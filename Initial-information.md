@@ -14,7 +14,7 @@ Slenderman and metroidvania
 ### What would be the most prioritized goals for the development?
 The MVP.
 ### Other possible goals you want to set for the team?
-- None for now.
+None for now.
 
 ## Target group
 ### What kind of gamers play this game?
@@ -64,4 +64,4 @@ Krampus found in a cellar dug too deep
 - Flee the island
 
 ### Does the player have health?
-- Maybe.
+Maybe.
