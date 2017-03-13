@@ -2,8 +2,10 @@
 
 ## Heightmap
 
-Image: 16 bit grayscale .png (store)
+Image: 16 bit grayscale 1025 x 1025 .png (preserved)
 
-Image: 16 bit grayscale .raw (use)
+Image: 16 bit grayscale 1025 x 1025 .raw (in use)
+
+Note: Byte order Windows.
 
 http://sta.sh/0qirwhg3d5r
