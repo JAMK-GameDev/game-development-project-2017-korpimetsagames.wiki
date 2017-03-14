@@ -6,7 +6,7 @@
 
 ## Heightmap
 
-Image: 16 bit grayscale 1025 x 1025 .png (preserved)
+Image: 16 bit grayscale 1025 x 1025 .bmp (preserved)
 
 Image: 16 bit grayscale 1025 x 1025 .raw (in use)
 
