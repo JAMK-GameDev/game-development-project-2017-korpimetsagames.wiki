@@ -2,7 +2,7 @@
 
 [concept art batch 2](http://orig07.deviantart.net/443d/f/2017/072/3/d/second_batch_sketches_by_nettimato-db27ae6.jpg)
 
-[Krampus concept art](http://orig03.deviantart.net/b0d2/f/2017/073/f/7/kramp_us_by_nettimato-db29wur.jpg)
+[Krampus concept art](http://orig13.deviantart.net/ea6f/f/2017/076/6/f/krampus_by_nettimato-db29wur.jpg)
 
 ## Heightmap
 
