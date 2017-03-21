@@ -4,6 +4,8 @@
 
 [Krampus concept art](http://orig13.deviantart.net/ea6f/f/2017/076/6/f/krampus_by_nettimato-db29wur.jpg)
 
+[Suggestion for Krampus behaviour](http://orig08.deviantart.net/f9a9/f/2017/080/a/3/ai_by_nettimato-db31vcc.png)
+
 ## Heightmap
 
 Image: 16 bit grayscale 1025 x 1025 .bmp (preserved)
