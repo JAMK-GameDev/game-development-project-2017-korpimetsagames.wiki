@@ -1,7 +1,6 @@
 ## Janne
 |Milloin|Paljonko|Mitä|
 |:----:|:----:|:----:|
-|
 
 ## Jesse
 |Milloin|Paljonko|Mitä|
