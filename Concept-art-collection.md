@@ -4,6 +4,8 @@
 
 [photobash shed](http://orig11.deviantart.net/1fd6/f/2017/086/a/4/shed_by_nettimato-db3ph7x.jpg)
 
+[photobash shotgun](http://orig11.deviantart.net/cb3b/f/2017/087/f/9/shotgun_blast_by_nettimato-db3t5zl.jpg)
+
 [day 1 concept art](http://orig09.deviantart.net/e753/f/2017/066/c/9/concept_arts_for_krampus_game_by_nettimato-db1ir1m.jpg)
 
 [concept art batch 2](http://orig07.deviantart.net/443d/f/2017/072/3/d/second_batch_sketches_by_nettimato-db27ae6.jpg)
