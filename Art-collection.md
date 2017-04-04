@@ -1,3 +1,5 @@
+## Concept art
+
 [photobash boat](http://orig11.deviantart.net/1c3a/f/2017/086/3/c/photobash_by_nettimato-db3pb5a.jpg)
 
 [photobash Krampus encounter](http://orig01.deviantart.net/6b27/f/2017/086/f/6/mama_scary_by_nettimato-db3pdft.jpg)
@@ -13,6 +15,10 @@
 [Krampus concept art](http://orig13.deviantart.net/ea6f/f/2017/076/6/f/krampus_by_nettimato-db29wur.jpg)
 
 [Suggestion for Krampus behaviour](http://orig08.deviantart.net/f9a9/f/2017/080/a/3/ai_by_nettimato-db31vcc.png)
+
+## Assets
+
+[menu icons](http://sta.sh/21fbrg2qz566)
 
 [test skybox](http://sta.sh/26i6xyrv3a8)
 
