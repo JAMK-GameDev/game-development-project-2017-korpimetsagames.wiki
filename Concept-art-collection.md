@@ -14,6 +14,8 @@
 
 [Suggestion for Krampus behaviour](http://orig08.deviantart.net/f9a9/f/2017/080/a/3/ai_by_nettimato-db31vcc.png)
 
+[test skybox](http://sta.sh/26i6xyrv3a8)
+
 ## Model dump
 
 [link](https://drive.google.com/open?id=0B7N-_efoNzc1eFNzem5QYUE3VTA)
