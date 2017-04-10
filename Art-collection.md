@@ -12,6 +12,8 @@
 
 [concept art batch 2](http://orig07.deviantart.net/443d/f/2017/072/3/d/second_batch_sketches_by_nettimato-db27ae6.jpg)
 
+[concept art for keys](http://orig05.deviantart.net/f64e/f/2017/100/6/f/wp_20170410_002_by_nettimato-db5av7t.jpg)
+
 [Krampus concept art](http://orig13.deviantart.net/ea6f/f/2017/076/6/f/krampus_by_nettimato-db29wur.jpg)
 
 [Suggestion for Krampus behaviour](http://orig08.deviantart.net/f9a9/f/2017/080/a/3/ai_by_nettimato-db31vcc.png)
@@ -22,9 +24,7 @@
 
 [test skybox](http://sta.sh/26i6xyrv3a8)
 
-## Model dump
-
-[link](https://drive.google.com/open?id=0B7N-_efoNzc1eFNzem5QYUE3VTA)
+[google drive asset dump](https://drive.google.com/open?id=0B7N-_efoNzc1eFNzem5QYUE3VTA)
 
 ## Heightmap
 
