@@ -38,6 +38,8 @@
 
 [google drive asset dump](https://drive.google.com/open?id=0B7N-_efoNzc1eFNzem5QYUE3VTA)
 
+[Sounds](https://www.dropbox.com/sh/m1v38neu83pb7le/AAD3wADaSqEbgJXbfYV-suXUa?dl=0)
+
 ## Heightmap
 
 Image: 16 bit grayscale 1025 x 1025 .bmp (preserved)
