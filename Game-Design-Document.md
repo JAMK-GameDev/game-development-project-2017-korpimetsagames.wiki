@@ -53,7 +53,7 @@ The boogeyman’s methods for finding the player are its senses of smell, hearin
 
 #### Smell
 
-Smell is used to give the boogeyman the general location to search the player in. It works by taking a random point in a circle around the player as the boogeyman’s destination. If the boogeyman does not find the player by the time it reaches the destination, a new random destination will be chosen near the player. This is repeated a few times, after which the boogeyman will temporarily leave the vicinity by choosing a new destination from anywhere on the isle. Afterwards, the boogeyman will repeat the search.
+Smell is used to give the boogeyman the general location to search the player in. It works by taking a random point in a circle around the player as the boogeyman’s destination. If the boogeyman does not find the player by the time it reaches the destination, random destinations will be chosen and checked near the location. After this the boogeyman will gain a new scent trail.
 
 If the boogeyman spots the player but loses track of him, it will first go to the last known location, then resume searching for him by smell.
 
@@ -63,12 +63,11 @@ The boogeyman has a cone of vision. If the player enters it and there is nothing
 
 #### Sound
 
-
 If the player or certain parts of the environment make enough noise for the boogeyman to hear, it will head to the origin point of the noise, then search its vicinity as if it were the player and the boogeyman was using its sense of smell.
 
 ### The Player
 
-The player has a fear level. This attribute increases while the player looks at the boogeyman, and slowly decreases otherwise. Should the fear level raise high enough, the boogeyman will become enraged.
+The player has fear levels. The fear intensifies while the player looks at the boogeyman, and slowly decreases otherwise. Should the fear level raise high enough, the boogeyman will become enraged. Fear also increases the level of noise the player makes and can paralyze him if bad enough.
 
 The player’s two principal means of avoiding the boogeyman are running and hiding.
 
@@ -84,9 +83,19 @@ Endurance is a long-term attribute that governs the running speed of the player,
 
 The player can avoid the boogeyman’s attention by keeping out of its sight and refraining from making noise. The environment offers means to do this primarily with trees and rocks in the area, along with the buildings. However, there are also dangers that work against the player, such as fallen branches that the player might step on, generating noise for the boogeyman to hear.
 
+Crouching reduces noise the player makes while sprinting increases it. Standing completely still reduces the odds of being spotted.
+
 ### Items
 
 The player can acquire a number of items that will be helpful or required to escape from the island.
+
+#### Alcohol
+
+Reduces fear level and increases endurance.
+
+#### Key
+
+The key can be used to open doors.
 
 #### Flashlight
 
@@ -102,7 +111,7 @@ The motor must be found and brought to the boat, as it lacks one at the start of
 
 #### Crowbar
 
-The crowbar can be used to open jammed doors.
+The crowbar can be used to open doors.
 
 #### Shotgun
 
