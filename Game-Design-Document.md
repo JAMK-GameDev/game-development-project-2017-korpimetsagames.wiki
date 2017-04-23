@@ -144,8 +144,8 @@ Afterwards, the player returns to the motor, finally succeeding in moving it to 
 
 ### Premade Assets
 
-*Ultimate Fantasy Creator Lite: Boat, sheds, piers, other props
-*Green Forest: Pine-type trees, ground
+* Ultimate Fantasy Creator Lite: Boat, sheds, piers, other props
+* Green Forest: Pine-type trees, ground
 * NatureStarterKit2: Grass
 * Time Of Day System Free: Skybox, time of day, natural lighting	
 * Standard Assets: Water
