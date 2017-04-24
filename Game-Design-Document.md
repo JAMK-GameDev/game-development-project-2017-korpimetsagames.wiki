@@ -1,5 +1,5 @@
 # Isolation Game Design Document
-(Codename: Krampus)
+**(Code name: Krampus)**
 ## Overview
 
 You find yourself on a secluded island… somewhere. A boat could get you back to civilization, but it would need oars or a motor to serve that function.
