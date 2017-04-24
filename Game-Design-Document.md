@@ -1,5 +1,5 @@
-# Krampus Game Design Document
-
+# Isolation Game Design Document
+(Codename: Krampus)
 ## Overview
 
 You find yourself on a secluded island… somewhere. A boat could get you back to civilization, but it would need oars or a motor to serve that function.
@@ -10,7 +10,7 @@ Or so you will soon wish...
 
 ## Theme / Setting / Genre
 
-Krampus is a first person survival horror game set on a small Finnish island during a dark autumn night.
+Isolation is a first person survival horror game set on a small Finnish island during a dark autumn night.
 
 ## Core Gameplay Aspects
 
@@ -28,11 +28,11 @@ While on the island, the player is hunted by an enemy, Krampus (also referred to
 
 ## Targeted platforms
 
-Krampus is targeted for Windows PCs.
+Isolation is targeted for Windows PCs.
 
 ## Project Description
 
-Krampus is a game prototype meant to be developed during TTOW0221 Game Development Project course.
+Isolation is a game prototype meant to be developed during TTOW0221 Game Development Project course.
 
 ## Core Gameplay Mechanics
 
