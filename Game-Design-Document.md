@@ -14,6 +14,10 @@ Krampus is a first person survival horror game set on a small Finnish island dur
 
 ## Core Gameplay Aspects
 
+### Core Loop
+
+![core loop sketch](http://orig01.deviantart.net/178c/f/2017/114/9/9/in_a_nutshell_by_nettimato-db6ycks.png)
+
 ### Exploration
 
 The player can search his surroundings on the island, such as cabins and sheds, to find items that could help him survive, and ultimately to escape by a boat.
