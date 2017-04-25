@@ -1,5 +1,5 @@
 * [GDD](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/Game-Design-Document)
 * [Art Collection](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/Art-collection)
-* [Project Plan](https://www.dropbox.com/s/s2qkm5kcvtuj5jk/Project_Plan.docx?dl=0)
-* [Risk Management Plan](https://www.dropbox.com/s/ift7oqp0ik064av/Risk_Management_Plan.docx?dl=0)
+* [Project Plan](https://www.dropbox.com/s/6bj0uc7g9z44u71/Project_Plan.docx?dl=0)
+* [Risk Management Plan](https://www.dropbox.com/s/phvob4a9a3adnh3/Risk_Management_Plan.docx?dl=0)
 * [Presentation](https://drive.google.com/open?id=0B_vZo2kxOT_2Z2tWelc3aEVjMW8)
