@@ -4,5 +4,5 @@
 * [Risk Management Plan](https://www.dropbox.com/s/phvob4a9a3adnh3/Risk_Management_Plan.docx?dl=0)
 * [Presentation](https://drive.google.com/open?id=0B_vZo2kxOT_2Z2tWelc3aEVjMW8)
 * [New presentation](https://drive.google.com/file/d/0B3Ik-gZdZbpjVU5UMGJwSHlBaTQ/view?usp=sharing)
-* [Video 1](https://drive.google.com/file/d/0B3Ik-gZdZbpjM0F2Q0dHNGd6RFU/view?usp=sharing)
-* [Video 2](https://drive.google.com/file/d/0B3Ik-gZdZbpjZUxfLWw5OHpWT3c/view?usp=sharing)
+* [Video 1, google drive](https://drive.google.com/file/d/0B3Ik-gZdZbpjM0F2Q0dHNGd6RFU/view?usp=sharing)
+* [Video 2, google drive](https://drive.google.com/file/d/0B3Ik-gZdZbpjZUxfLWw5OHpWT3c/view?usp=sharing)
