@@ -37,7 +37,20 @@ Each group member learned new things during the project and developed their prof
 #### Team members' thoughts about the project and the lessons learned
 
 ##### Janne Möttölä
-Diipadaapa
+
+My role in the project was a producer/programmer. If people had spare time, I assigned tasks to team members during the project and made sure they were done in time. Also I made the monster behavior from scratch and all the mechanics related to that, like hiding. I tried to add the original krampus model to the game, but there were some difficulties, as the skeleton had been lost during the import. Insetad I got an unity asset for it, animated it and added the sounds provided by the rest of the team.  In the end I set all the items in their final positions, including houses.
+
+Things I did/learned:
+- Unity3D
+- Animation controller
+- A little bit of Blender and creating bones for the models
+- AI state machine
+- Navigation mesh/agent
+- Project management
+- Building terrain
+- etc
+
+**=> Grade suggestion: 5**
 
 ##### Aleksi Vuorela
 
@@ -59,6 +72,7 @@ Diipadaapa
 Diipadaapa
 
 ##### Jesse Valjakka
+Diipadaapa
 
 ### 4.2.	Self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
