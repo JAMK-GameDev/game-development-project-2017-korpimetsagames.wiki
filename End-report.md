@@ -13,7 +13,7 @@ The task was to design and make the game with a within the limits of good taste.
 The project was success. The team delivered that which they intended to make and more.
 
 ### 2.2.	 Success of the project (plan vs. outcome)
-
+asdasdasda
 
 ## 3.	PROBLEMS AND RESOLUTIONS
 
@@ -83,14 +83,10 @@ The team grouped up and got to work quickly. Differences of vision were found du
 
 Disasters were avoided during the project, even though there were lots of challenges.	
 
-#### 4.2.2.	Planning (project work)
-
-The project manager supervised the progress of the project and ensured that the high priority issues were completed sufficiently quickly. If it seemed that thing should be rushed, more team members would be allocated.
-
-#### 4.2.3.	Attitude
+#### 4.2.2.	Attitude
 
 From the very beginning, the group was vigorously focusing on the project, in which the challenges were bravely taken up and resolved. New things were not feared and the teams resolve lasted in the face of problems.
 
-#### 4.2.4.	Result
+#### 4.2.3.	Result
 
 The wheel was not re-invented during the project, but the team produced a product that corresponds the given definitions. As an experience, the project was extremely valuable to the members of the group and the result is satisfying.
