@@ -1,4 +1,4 @@
-# LOPPURAPORTTI
+# END REPORT
 ## 1.	INTRODUCTION
 This document addresses the project retrospective, including its successes and problems.
 
