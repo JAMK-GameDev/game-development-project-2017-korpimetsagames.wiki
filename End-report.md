@@ -1,0 +1,80 @@
+# LOPPURAPORTTI
+## 1.	INTRODUCTION
+This document addresses the project retrospective, including its successes and problems.
+
+The aim of the project was to produce a game that serves as a basis for the success evaluation of the Game Programming Project Course.
+
+## 2.	TASK, OBJECTIVES AND RESULTS
+
+The task was to design and make the game with a within the limits of good taste. The subject was chosen as a survival horror game, such as Slenderman.
+
+### 2.1.	Summary of the project's realization
+
+The project was success. The team delivered that which they intended to make and more.
+
+### 2.2.	 Success of the project (plan vs. outcome)
+
+
+## 3.	PROBLEMS AND RESOLUTIONS
+
+The project did not complete without problems. This chapter addresses problems and their solutions during the project.
+
+###3.1.	Problems with design
+
+###3.2.	Problems in execution
+
+###3.3.	Realized risks and their resolution
+
+
+## 4.	SUMMARY
+The group saw the project successful despite the difficulties. The ultimate output does what was planned.
+
+### 4.1.	Essential lessons
+Each group learned new things during the project and developed into their professional skills.
+
+#### Team members' thoughts about the project and the lessons learned
+
+##### Janne Möttölä
+Diipadaapa
+
+##### Aleksi Vuorela
+Diipadaapa
+
+##### Valtteri Mäntylä-Blå
+Diipadaapa
+
+##### Kalle
+Diipadaapa
+
+##### Jani Kähkönen
+Diipadaapa
+
+##### Jesse Valjakka
+
+### 4.2.	Self apprisal
+The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
+
+#### 4.2.1.	Ryhmätyö
+
+Tiimi ryhmäytyi ja pääsi tekemisen makuun nopeasti. Näkemyseroja löytyi projektin aikana, mutta niistä päästiin eteenpäin hyvillä mielin, eikä vakavia kriisejä ryhmän sisällä syntynyt. Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
+
+The team grouped up and got to work quickly. Differences of vision were found during the project, but they were well-received and no serious crises occurred within the group. The problems encountered in the project were not feared to be raised and resolved in the group. Communication worked and thus integrating the different interfaces of the project with each other worked without any major problems. Also members of the project team were able to investigate and retrieve information independently when needed to.
+
+Disasters were avoided during the project, even though there were lots of challenges.	
+
+#### 4.2.2.	Planning (project work)
+
+The project manager supervised the progress of the project and ensured that the high priority issues were completed sufficiently quickly. If it seemed that thing should be rushed, more team members would be allocated.
+
+#### 4.2.3.	Attitude
+
+From the very beginning, the group was vigorously focusing on the project, in which the challenges were bravely taken up and resolved. New things were not feared and the teams resolve lasted in the face of problems.
+
+#### 4.2.4.	Result
+
+The wheel was not re-invented during the project, bit the team produced a product that corresponds the given definitions. As an experience, the project was extremely valuable to the members of the group and the result is satisfying.
+
+### 4.3.	Suggestion for grading
+**5**.
+
+The team delivered a great game.
