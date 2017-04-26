@@ -20,11 +20,13 @@ The project was success. The team delivered that which they intended to make and
 The project did not complete without problems. This chapter addresses problems and their solutions during the project.
 
 ###3.1.	Problems with design
+asdasddad
 
 ###3.2.	Problems in execution
+asdasdsad
 
 ###3.3.	Realized risks and their resolution
-
+asdasdsa
 
 ## 4.	SUMMARY
 The group saw the project successful despite the difficulties. The ultimate output does what was planned.
