@@ -32,7 +32,7 @@ asdasdsa
 The group saw the project successful despite the difficulties. The ultimate output does what was planned.
 
 ### 4.1.	Essential lessons
-Each group learned new things during the project and developed into their professional skills.
+Each group member learned new things during the project and developed their professional skills.
 
 #### Team members' thoughts about the project and the lessons learned
 
