@@ -72,7 +72,7 @@ From the very beginning, the group was vigorously focusing on the project, in wh
 
 #### 4.2.4.	Result
 
-The wheel was not re-invented during the project, bit the team produced a product that corresponds the given definitions. As an experience, the project was extremely valuable to the members of the group and the result is satisfying.
+The wheel was not re-invented during the project, but the team produced a product that corresponds the given definitions. As an experience, the project was extremely valuable to the members of the group and the result is satisfying.
 
 ### 4.3.	Suggestion for grading
 **5**.
