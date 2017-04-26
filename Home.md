@@ -4,7 +4,4 @@
 * [Risk Management Plan](https://www.dropbox.com/s/phvob4a9a3adnh3/Risk_Management_Plan.docx?dl=0)
 * [Synopsis](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/Game-idea-synopsis)
 * [Presentation](https://drive.google.com/file/d/0B3Ik-gZdZbpjVU5UMGJwSHlBaTQ/view?usp=sharing)
-* [Video 1, google drive](https://drive.google.com/file/d/0B3Ik-gZdZbpjM0F2Q0dHNGd6RFU/view?usp=sharing)
-* [Video 1, youtube](https://youtu.be/bq2fCgnBY0s)
-* [Video 2, google drive](https://drive.google.com/file/d/0B3Ik-gZdZbpjZUxfLWw5OHpWT3c/view?usp=sharing)
-* [Video 2, youtube](https://youtu.be/WfeDih70TGs)
+* [Gameplay video](https://youtu.be/bq2fCgnBY0s)
