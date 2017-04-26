@@ -2,11 +2,11 @@
 ## 1.	INTRODUCTION
 This document addresses the project retrospective, including its successes and problems.
 
-The aim of the project was to produce a game that serves as a basis for the success evaluation of the Game Programming Project Course.
+The aim of the project was to produce a game to serve as a basis for the teams evaluation for the Game Programming Project Course.
 
 ## 2.	TASK, OBJECTIVES AND RESULTS
 
-The task was to design and make the game with a within the limits of good taste. The subject was chosen as a survival horror game, such as Slenderman.
+The task was to design and make the game with a within the limits of good taste. The subject was chosen to be a survival horror game, such as Slenderman.
 
 ### 2.1.	Summary of the project's realization
 
