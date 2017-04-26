@@ -40,7 +40,14 @@ Each group member learned new things during the project and developed their prof
 Diipadaapa
 
 ##### Aleksi Vuorela
-Diipadaapa
+
+My main roles in the project were:
+
+* Programming all the functionality in the game, except Monster AI (made by Janne) and graphical effects in the scene (skybox, underwater, etc. made by Jani). I had experience with Unity before so I was familiar with many things already. I have not created a 3D game before though and I learned lots of new stuff on the scripting side of 3D games.
+
+* Unity project coordination: I had most experience with Unity in the team so I managed integrating stuff that people had created on their own: adding graphical assets to the game, merging code/scenes etc. I knew from past experience about the painful merge conflicts of scenes. I tried out the **UnityYAMLMerge** tool in this project ([Good tutorial](http://werc.iridia.fr/Blog/2016/02/11/0/)) to fix them and it worked quite well, but manual conflict solving was needed often too.
+
+**=> Grade suggestion: 5**
 
 ##### Valtteri Mäntylä-Blå
 Diipadaapa
