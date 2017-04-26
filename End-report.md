@@ -56,9 +56,7 @@ Diipadaapa
 ### 4.2.	Self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
 
-#### 4.2.1.	Ryhmätyö
-
-Tiimi ryhmäytyi ja pääsi tekemisen makuun nopeasti. Näkemyseroja löytyi projektin aikana, mutta niistä päästiin eteenpäin hyvillä mielin, eikä vakavia kriisejä ryhmän sisällä syntynyt. Projektissa ilmenneitä ongelmatilanteita ei pelätty tuoda esille ja ne ratkaistiin ryhmässä silloin kun yksilöllä oli vaikeuksia. Kommunikointi toimi ja siten myös projektin eri rajapintojen integrointi toisiinsa toimi ilman suurempia ongelmia.
+#### 4.2.1.	Teamwork
 
 The team grouped up and got to work quickly. Differences of vision were found during the project, but they were well-received and no serious crises occurred within the group. The problems encountered in the project were not feared to be raised and resolved in the group. Communication worked and thus integrating the different interfaces of the project with each other worked without any major problems. Also members of the project team were able to investigate and retrieve information independently when needed to.
 
