@@ -63,9 +63,6 @@ My main roles in the project were:
 
 **=> Grade suggestion: 5**
 
-##### Valtteri Mäntylä-Blå
-Diipadaapa
-
 ##### Kalle Rantala
 
 I was the project's game designer (further developing the idea of a Slenderman-esque game that others had decided on).
@@ -73,11 +70,14 @@ I also created the natural environment and the layout for the island. I did some
 
 **=> Grade suggestion: 3** 
 
+##### Valtteri Mäntylä-Blå
+TODO
+
 ##### Jani Kähkönen
-Diipadaapa
+TODO
 
 ##### Jesse Valjakka
-Diipadaapa
+TODO
 
 ## 3.	Self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
