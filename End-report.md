@@ -4,37 +4,38 @@ This document addresses the project retrospective, including its successes and p
 
 The aim of the project was to produce a game to serve as a basis for the teams evaluation for the Game Programming Project Course.
 
-## 2.	TASK, OBJECTIVES AND RESULTS
+## 2.	SUMMARY
 
-The task was to design and make the game with a within the limits of good taste. The subject was chosen to be a survival horror game, such as Slenderman.
+### 2.1.	 What went right
 
-### 2.1.	Summary of the project's realization
+#### Communication
 
-The project was success. The team delivered that which they intended to make and more.
+The team kept regular contact through WhatsApp, which allowed quick questions and responses between the team members.
 
-### 2.2.	 Success of the project (plan vs. outcome)
-asdasdasda
+#### Achieving overall vision
 
-## 3.	PROBLEMS AND RESOLUTIONS
+The produced game was close to what we originally had in mind, without any significant sacrifices.
 
-The project did not complete without problems. This chapter addresses problems and their solutions during the project.
+#### Unity experience
 
-### 3.1.	Problems with design
-asdasddad
+The team learned a lot about using Unity as well as gained enthusiasm towards game development.
 
-### 3.2.	Problems in execution
-asdasdsad
+#### Taking advantage of premade assets
 
-### 3.3.	Realized risks and their resolution
-asdasdsa
+Early adoption of some of the premade assets, such as the Time Of Day system and the nature assets was a real time-saver and let the team focus on other tasks, as well as contributed significantly to the atmosphere of the game.
 
-## 4.	SUMMARY
+### 2.2.	What went wrong
+
+#### Asset creation toubles
+
+Some of the assets proved unexpectedly troublesome. The cabin model, an essential asset, was ready very late into the project, and some of the buildings had to be replaced with premade assets as the result.
+
+Likewise animating the boogeyman had some issues, which led to the use of a premade asset instead.
+
 The group saw the project successful despite the difficulties. The ultimate output does what was planned.
 
-### 4.1.	Essential lessons
+### 2.3.	Essential lessons
 Each group member learned new things during the project and developed their professional skills.
-
-#### Team members' thoughts about the project and the lessons learned
 
 ##### Janne Möttölä
 
@@ -78,19 +79,19 @@ Diipadaapa
 ##### Jesse Valjakka
 Diipadaapa
 
-### 4.2.	Self apprisal
+## 3.	Self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
 
-#### 4.2.1.	Teamwork
+### 3.1.	Teamwork
 
 The team grouped up and got to work quickly. Differences of vision were found during the project, but they were well-received and no serious crises occurred within the group. The problems encountered in the project were not feared to be raised and resolved in the group. Communication worked and thus integrating the different interfaces of the project with each other worked without any major problems. Also members of the project team were able to investigate and retrieve information independently when needed to.
 
 Disasters were avoided during the project, even though there were lots of challenges.	
 
-#### 4.2.2.	Attitude
+### 3.2.	Attitude
 
 From the very beginning, the group was vigorously focusing on the project, in which the challenges were bravely taken up and resolved. New things were not feared and the teams resolve lasted in the face of problems.
 
-#### 4.2.3.	Result
+### 3.2.	Result
 
 The wheel was not re-invented during the project, but the team produced a product that corresponds the given definitions. As an experience, the project was extremely valuable to the members of the group and the result is satisfying.
