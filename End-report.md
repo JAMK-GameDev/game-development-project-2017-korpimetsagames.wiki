@@ -65,8 +65,12 @@ My main roles in the project were:
 ##### Valtteri Mäntylä-Blå
 Diipadaapa
 
-##### Kalle
-Diipadaapa
+##### Kalle Rantala
+
+I was the project's game designer (further developing the idea of a Slenderman-esque game that others had decided on).
+I also created the natural environment and the layout for the island. I did some technology research and asset-hunting for the team, generally trying to make the game's features as viable to make within the short development time frame. I had not used Unity before this course, and learned a bunch of things about using the game engine, along with general project skills.
+
+**=> Grade suggestion: 3** 
 
 ##### Jani Kähkönen
 Diipadaapa
