@@ -6,6 +6,8 @@ The aim of the project was to produce a game to serve as a basis for the teams e
 
 ## 2.	SUMMARY
 
+The group saw the project successful despite the difficulties. The ultimate output does what was planned.
+
 ### 2.1.	 What went right
 
 #### Communication
@@ -31,8 +33,6 @@ Early adoption of some of the premade assets, such as the Time Of Day system and
 Some of the assets proved unexpectedly troublesome. The cabin model, an essential asset, was ready very late into the project, and some of the buildings had to be replaced with premade assets as the result.
 
 Likewise animating the boogeyman had some issues, which led to the use of a premade asset instead.
-
-The group saw the project successful despite the difficulties. The ultimate output does what was planned.
 
 ### 2.3.	Essential lessons
 Each group member learned new things during the project and developed their professional skills.
