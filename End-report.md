@@ -34,7 +34,7 @@ Some of the assets proved unexpectedly troublesome. The cabin model, an essentia
 
 Likewise animating the boogeyman had some issues, which led to the use of a premade asset instead.
 
-### 2.3.	Essential lessons
+### 2.3.	Roles, essential lessons and grade suggestions
 Each group member learned new things during the project and developed their professional skills.
 
 ##### Janne Möttölä
@@ -79,7 +79,7 @@ TODO
 ##### Jesse Valjakka
 TODO
 
-## 3.	Self apprisal
+## 3.	Team self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
 
 ### 3.1.	Teamwork
