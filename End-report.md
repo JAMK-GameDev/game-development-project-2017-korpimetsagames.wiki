@@ -71,7 +71,9 @@ I also created the natural environment and the layout for the island. I did some
 **=> Grade suggestion: 3** 
 
 ##### Valtteri Mäntylä-Blå
-TODO
+Main artist, i started generating ideas and drawing them on paper as concept art starting as soon as the base idea was chosen for the game. i created the meshes and textures for all items player can equip and pick up, as well as the original Krampus model that was left unused due to issues with exporting the model with bones and animating it. i recorded a few audio lines and created the UI sprites. although i have past experience on game development (which helped me contribute ideas to balance the game at various points), i had not used very advanced game engines before, and i was impressed by what can be accomplished with proper lighting engine, functional texture alpha channel and normal + specular maps. i learned that i am not enough to produce all 3D assets alone, however when premade assets were taken in use, i had to start asking for more work to do..
+
+grade suggestion: 4
 
 ##### Jani Kähkönen
 TODO
