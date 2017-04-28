@@ -99,7 +99,12 @@ Things that I learned:
 **=> Grade suggestion: 5**
 
 ##### Jesse Valjakka
-TODO
+
+I was sound designer and also created main menu UI.
+
+I learned more about creating/editing sound for a game. I had earlier experience in this through a music course I took last summer. Also I got experience in making UI with Unity which can be quite a pain, but I atleast think myself that I did a decent job at it. In general I learned alot about Unity3D, sound editing, some 3D modelling (more as a practice) and project skills.
+
+**=> Grade suggestion: 3**
 
 ## 3.	Team self apprisal
 The group was strongly self-guided, and there was no ambiguity about who was to take which role. Everyone learned a lot during the project and everyone's contribution is reflected in the end result.
