@@ -76,7 +76,27 @@ Main artist, i started generating ideas and drawing them on paper as concept art
 grade suggestion: 4
 
 ##### Jani Kähkönen
-TODO
+
+My main roles in the project were:
+
+Programmer
+
+My role as a programmer focused mainly on creating graphic effects such as atmospheric and underwater effects. I had no previous experience of the game development in the Unity3D.
+
+Artist
+
+My role as an artist focused mainly on 3d modeling (Cabin) and 2d texturing (Cabin textures). I had no previous experience in 3D modeling in the Blender.
+
+Things that I learned:
+
+* Unity3D
+* Blender
+* Graphical effects (darkness, light, underwater)
+* 3D modeling
+* 2D textures (height, normal, specular)
+* Project skills
+
+**=> Grade suggestion: 5**
 
 ##### Jesse Valjakka
 TODO
