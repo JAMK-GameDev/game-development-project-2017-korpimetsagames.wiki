@@ -18,7 +18,7 @@
 |21.4|4h|Fixes and UI changes|
 |22.4|6h|Place items and prefabs into the map, cleaning, monster sounds|
 |23.4|9h|Place items and prefabs, balancing, bugfixes|
-|24.4|10h|Toning the environment and mechanics, add trails|
+|24.4|10h|Toning the environment and mechanics, add trails, create presentation|
 
 **Total 99h**
 
