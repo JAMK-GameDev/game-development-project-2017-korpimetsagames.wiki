@@ -39,7 +39,7 @@ Each group member learned new things during the project and developed their prof
 
 ##### Janne Möttölä
 
-My role in the project was a producer/programmer. If people had spare time, I assigned tasks to team members during the project and made sure they were done in time. Also I made the monster behavior from scratch and all the mechanics related to that, like hiding. I tried to add the original krampus model to the game, provided by Valtteri, but there were some difficulties as the skeleton had been lost during the import. Instead I got an unity asset for it, animated it and added the sounds provided by the rest of the team.  In the end I set all the items in their final positions, including houses.
+My role in the project was a producer/programmer. If people had spare time, I assigned tasks to team members during the project and made sure they were done in time. Also I made the monster behavior from scratch and all the mechanics related to that, like hiding. I tried to add the original krampus model to the game, provided by Valtteri, but there were some difficulties as the skeleton had been lost during the import. Instead I got an unity asset for it, animated it and added the sounds provided by the rest of the team.  In the end I set all the items in their final positions, including houses. I had no prior experience of Unity.
 
 Things I did/learned:
 - Unity3D
