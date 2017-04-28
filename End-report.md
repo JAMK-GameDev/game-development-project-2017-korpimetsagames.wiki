@@ -102,7 +102,7 @@ Things that I learned:
 
 I was sound designer and also created main menu UI.
 
-I learned more about creating/editing sound for a game. I had earlier experience in this through a music course I took last summer. Also I got experience in making UI with Unity which can be quite a pain, but I atleast think myself that I did a decent job at it. In general I learned alot about Unity3D, sound editing, some 3D modelling (more as a practice) and project skills.
+I learned more about creating/editing sound for a game. I had earlier experience in this through a music course I took last summer. Also I got experience in making UI with Unity which can be quite a pain, but I atleast think myself that I did a decent job at it. In general I learned alot about Unity3D, sound editing, some 3D modelling (more as a practice) and project skills. For me the project was a good experience in general.
 
 **=> Grade suggestion: 3**
 
