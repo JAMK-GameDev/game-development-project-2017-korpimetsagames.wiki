@@ -6,3 +6,4 @@
 * [Presentation](https://drive.google.com/file/d/0B3Ik-gZdZbpjVU5UMGJwSHlBaTQ/view?usp=sharing)
 * [Gameplay video](https://youtu.be/bq2fCgnBY0s)
 * [End report](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/End-report)
+* [Working hours](https://github.com/JAMK-GameDev/game-development-project-2017-korpimetsagames/wiki/Working-hours)
