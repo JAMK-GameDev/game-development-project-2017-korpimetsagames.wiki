@@ -41,7 +41,14 @@
 ## Jani
 |When|How much|What|
 |:----:|:----:|:----:|
-||||
+| Week 1 | 15h | Terrain from heightmap, pathfinding |
+| Week 2 | 30h | Player falling, night time, day and night cycle |
+| Week 3 | 20h | Light effects |
+| Week 4 | 30h | Underwater effects |
+| Week 5 | 75h | Cabin model and textures |
+| Week 6 | 15h | Drowning, cabin normal and specular maps, light and fog adjustments |
+
+**Total 185h**
 
 ## Aleksi
 |When|How much|What|
