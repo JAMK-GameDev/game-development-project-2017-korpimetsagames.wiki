@@ -91,7 +91,7 @@ Things that I learned:
 
 * Unity3D
 * Blender
-* Graphical effects (darkness, light, underwater)
+* Graphical effects (darkness, light, bloom, blur)
 * 3D modeling
 * 2D textures (height, normal, specular)
 * Project skills
