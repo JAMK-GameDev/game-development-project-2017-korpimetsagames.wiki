@@ -90,4 +90,11 @@ O_o
 ## Aleksi
 |When|How much|What|
 |:----:|:----:|:----:|
-||||
+| Week 1 | 20h | Version control, FPSController, item pick ups, equip items |
+| Week 2 | 15h | Inventory system, flashlight |
+| Week 3 | 20h | Inventory system, interact system |
+| Week 4 | 30h | New FPSController, combat system, crowbar melee |
+| Week 5 | 30h | Interact system, door system, boat quest |
+| Week 6 | 60h | Boat quest, shooting system, stamina, alcohol, game endings, sounds, cheats |
+
+**Total 175h**
