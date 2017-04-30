@@ -73,7 +73,14 @@ O_o
 ## Jesse
 |When|How much|What|
 |:----:|:----:|:----:|
-||||
+| Week 1 | 8h | Brainstorming for the game idea |
+| Week 2 | 14h | Main Menu functionality, Main Menu UI design |
+| Week 3 | 15h | Tweaking main menu, Sound research |
+| Week 4 | 20h | Sound editing, 3D modelling (not used) |
+| Week 5 | 25h | Sound research and editing |
+| Week 6 | 28h | Final touches to Main menu scripts, UI design, Documentation |
+
+**Total 110h**
 
 ## Jani
 |When|How much|What|
